@@ -11,18 +11,41 @@ output: html_document
 
 # **My Projects**
 
-## Doctoral Research
-Test
-Coming soon!<br><br><br><br>
+## Ph.D. Research
 
+Currently, I am investigating how catchment biogeochemistry (silicate rock weathering, nitrate cycling) responds to changes in hydrology (snowmelt, dynamic storage, and recharge) caused by climate and human perturbations.
+<br><br>
+### Publications:
+**Knapp, A.S.**, Stewart, B., Kerins, D., Sullivan, P.L., Barnard, H.R., and Li, L., 2026. When Snowpacks Shrink: Declining Weathering and Export Rates but Rising Stream Solute Concentrations in Warming Mountains, Hydrological Processes 40 (5), e70539. [DOI: https://doi.org/10.1002/hyp.70539.](https://doi.org/10.1002/hyp.70539)
+​
+Kerins, D., **Knapp, A.S.**, Liu, F., Smykalov, V., Berzonsky, M.P., Vierbicher, A., Sadayappan, K., Stewart, B., Andrews, E.M., Sullivan, P.L., Barnard, H.R., Seibert, J., McPhillips, L., Singha, K., Li, L., 2025. Controls From Above and Below: Snow, Soil, and Steepness Drive Diverging Trends of Subsurface Water and Streamflow Dynamics, Hydrological Processes, 39 (4), e70120. [DOI: https://doi.org/10.1002/hyp.70120.](https://doi.org/10.1002/hyp.70120)
+​
+Warix, S., Johnson, K., Adamchak, C., Dumont., M, Kerins, D., **Knapp, A.S.**, Sarup, O., Miller, H., Newman, C., D'Arcy, S., Graup, L., Swift Bird, K., and Yilangai, R., 2025. Early career perspectives to broaden the scope of Critical Zone science, Earth's Future 13 (2). [DOI: https://doi.org/10.1029/2024EF005238.](https://doi.org/10.1029/2024EF005238)
+<br><br>
+### Selected Abstracts:
+**Knapp, A.S.**, Stewart, B., Sadayappan, K., and Li, L., 2026. Reading Streams: An Automated Procedure to Estimate Subsurface Water Chemistry from Stream Chemistry and Discharge Data, Pennsylvania State Interdisciplinary Environmental Research Symposium, University Park, PA. Poster presentation.
+
+Berzonsky, M., **Knapp, A.S.**, and Li, L., 2026. Investigating the Impact of Climate Extremes on Nitrate Export and Biogeochemistry, Pennsylvania State Interdisciplinary Environmental Research Symposium, University Park, PA. Poster presentation.
+
+Conway, C., Luo, Y., Berzonsky, M., **Knapp, A.S.**, Li, L., 2026. Dynamics of Nitrate Export in Tile-Drained Agricultural Watersheds: Analyzing Concentration-Discharge Patterns, Pennsylvania State Interdisciplinary Environmental Research Symposium, University Park, PA. Poster presentation.
+
+**Knapp, A.S.**, Sullivan, P. L., Barnard, H.R., K. Sadayappan, and Li, L., 2025. Controls of Diverse Nitrate Export Patterns. Gordon Research Conference: "Catchment Science: Interactions of Hydrology, Biology, and Geochemistry", Andover, NH. Poster.
+
+**Knapp, A.S.**, Barnard, H.R., Knowles, J.F., Sullivan, P. L., and Li, L., 2024. Changing Water Chemistry and Biogeochemical Reactions in a Warming Mountain Watershed. American Geophysical Union. Washington D.C., MD. Poster.
+
+**Knapp, A.S.**, K. Sadayappan, Sullivan, P. L., Barnard, H.R., and Li, L., 2024. Controls on Nitrate Transformations, Export, and CQ Patterns. American Geophysical Union. Washington D.C., MD. Presentation.
+
+**Knapp, A.S.**, Sullivan, P. L., Barnard, H.R., and Li, L., 2023. The Effect of Snowmelt and Recharge Dynamics on Rock Weathering in Sagehen Watershed, Sierra Nevada, CA. Gordon Research Conference: "Catchment Science: Interactions of Hydrology, Biology, and Geochemistry", Andover, NH. Poster.
+<br><br>
 ## M.S. Research
 
 During my M.S., I investigated the effects of hydrology (precipitation, drought, flow dynamics) on harmful algae in reservoirs under the supervision of Dr. Adam M. Milewski. My thesis research took place in Lakes Sidney Lanier and Allatoona, two Georgia, U.S.A. reservoirs in the Southeastern Piedmont ecoregion.
 <br><br>
-### Resulting Publications and Abstracts:
-
+### Peer-reviewed Publications:
 **Knapp, A.S.** and Milewski, A.M., 2020. Spatiotemporal relationships of phytoplankton blooms, drought, and rainstorms in freshwater reservoirs. Water, 12(2), p.404. [DOI: https://doi.org/10.3390/w12020404.](https://doi.org/10.3390/w12020404)
+<br><br>
 
+### Abstracts:
 **Knapp, A.S.**, Milewski, A.M., Rotz, R.R., Yilmaz, K.K., Fulton, S., James d.L., Webster, C., 2017. The Role of Drought and Storms in Harmful Algal Bloom Events in Two Georgia Piedmont Reservoirs. Geological Society of America, Abstracts with Program v 49. [Link to abstract.](10.1130/abs/2017AM-304040)
 
 **Knapp, A.S.** and Milewski, A.M., and Rotz, R.R., 2017. Temporal Relationship between Drought-Precipitation Patterns and Freshwater Harmful Algal Blooms in Lake Allatoona, Georgia. Georgia Water Resources Conference, Abstracts with Program. [Link to download program.](http://georgiawaterconference.org/wp-content/uploads/2017/04/2017_GWRC_Program_wCover.pdf)
